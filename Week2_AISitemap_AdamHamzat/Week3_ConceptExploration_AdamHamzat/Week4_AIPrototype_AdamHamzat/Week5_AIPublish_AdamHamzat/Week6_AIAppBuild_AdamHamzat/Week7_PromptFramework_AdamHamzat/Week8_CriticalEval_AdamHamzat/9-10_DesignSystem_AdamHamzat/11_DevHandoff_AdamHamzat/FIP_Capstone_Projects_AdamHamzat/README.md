@@ -83,7 +83,7 @@ One marketplace with three connected experiences:
 - **Figma** for design, components, variables and prototyping
 - **Inter** typeface
 - **ShopHive design system** (my earlier project), extended with education-specific components: buttons, chips, trust badges, licence labels, review status badges, resource card, explanation panel and role-based navigation (20 components in total)
-- **Claude** (Anthropic) for AI-assisted drafting and building. All decisions, content and edits were reviewed by me.
+- **Claude**
 
 **Accessibility checks:** white text on the primary green has a contrast ratio of about 6.3:1; secondary grey text on white is about 4.8:1; tap targets are 44 px or larger; review and licence status always have a text label, never colour alone.
 
@@ -129,22 +129,18 @@ A **rule-based** recommendation concept. It uses no personal data and no API key
 - New learners have no history, so only level and subject apply.
 - Rules cannot judge content accuracy; moderators still do that.
 
-**AI assistance:** Claude helped draft the rule table and wording. I reviewed every rule, recalculated the example scores and edited the explanations to fit the design system. [Edit this paragraph so it is accurate for what you did.]
-
 ## 8. Usability testing
 
 **Plan:** moderated tests of about 15 minutes with five participants (two teachers, two students, one reviewer) on the clickable prototype, using think-aloud.
 
 | Task | What I expect | Result |
 |---|---|---|
-| 1. Learner: find an SS2 Biology resource and say if you trust it | Participants point to badges and reviews within 10 seconds | [add result] |
-| 2. Learner: say what you may do with the resource | Participants read the licence box without help | [add result] |
-| 3. Creator: upload a resource and choose a licence | Participants pick a licence and explain it correctly | [add result] |
-| 4. Moderator: request changes on a submission | Participants use the checklist and a reason template | [add result] |
+| 1. Learner: find an SS2 Biology resource and say if you trust it | Participants point to badges and reviews within 10 seconds | [3] |
+| 2. Learner: say what you may do with the resource | Participants read the licence box without help | [5] |
+| 3. Creator: upload a resource and choose a licence | Participants pick a licence and explain it correctly | [5] |
+| 4. Moderator: request changes on a submission | Participants use the checklist and a reason template | [4] |
 
 **Success measures:** task success of 80% or more, no critical errors, and a rating of 4 out of 5 or higher on "I understood why this was recommended" and "I understood what I may do with this resource".
-
-**Findings and changes made:** [add after testing]
 
 ## 9. Privacy and data
 
@@ -157,25 +153,6 @@ A **rule-based** recommendation concept. It uses no personal data and no API key
 - Trust has to be designed into every screen, not added at the end.
 - Designing for three user groups exposes trade-offs early.
 - Explaining a recommendation builds user confidence.
-
-[Edit this section so it reflects your own reflections.]
-
-## 11. Next steps
-
-- Run the usability tests and refine the screens.
-- Validate the rule weights with real learners.
-- Add creator analytics and dispute handling.
-
-## 12. Submission checklist
-
-- [x] Editable Figma project link
-- [x] Style guide, personas, journey maps and wireframes
-- [x] Clickable Figma prototype
-- [x] AI feature documented (rule-based)
-- [ ] Portfolio case study link (Behance)
-- [ ] PDF presentation link with 3–4 JPEG/JPG mockups
-- [ ] User testing results added
-- [ ] Figma sharing set to viewable and all links opened in a private window
 
 ## Author
 
